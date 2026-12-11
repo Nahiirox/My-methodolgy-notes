@@ -1,5 +1,6 @@
 {
   "cssTheme": "Srcery",
   "accentColor": "#027e6f",
-  "theme": "system"
+  "theme": "system",
+  "showRibbon": true
 }

@@ -206,7 +206,7 @@ cd enum4linux-ng
 pip3 install -r requirements.txt
 ./enum4linux-ng.py <TARGET_IP> -A
 ```
-
+It's worth consulting this HackTricks guide on [Pentesting rpcbind](https://book.hacktricks.xyz/network-services-pentesting/pentesting-rpcbind)
 ## NFS
 
 Network File System, accesses remote filesystems over the network as if local. NFSv3 authenticates the client machine; NFSv4 authenticates the user, uses Kerberos, supports ACLs, is stateful, and needs only port 2049 (no portmapper). Uses ONC-RPC on TCP/UDP 111. No built-in authentication; relies on RPC for auth and UNIX UID/GID for authorization. Client and server UID/GID mappings don't have to match, so only trust this method on trusted networks.
@@ -325,7 +325,8 @@ Through a web proxy:
 ```http
 CONNECT <TARGET_IP>:25 HTTP/1.0
 ```
-
+We could attempt to enumerate more users with a tool such as [smtp-user-enum](https://github.com/pentestmonkey/smtp-user-enum)
+we could use a website such as [MXToolbox](https://mxtoolbox.com) or the tool `dig` to enumerate MX Records.
 ## IMAP / POP3
 
 IMAP: online email management on the server, folders, multiple simultaneous clients, port 143 (993 TLS). POP3: only list/retrieve/delete, no server-side folder management, port 110 (995 TLS). Both plaintext by default.

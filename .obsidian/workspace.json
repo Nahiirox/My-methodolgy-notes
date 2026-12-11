@@ -25,12 +25,14 @@
             "id": "fd7aa2dbade6b886",
             "type": "leaf",
             "state": {
-              "type": "pdf",
+              "type": "markdown",
               "state": {
-                "file": "24 - Windows Privilege Escalation/Windows Privilege Escalation - cheatsheet.pdf"
+                "file": "09 - Attacking Common Services/Attacking Common Services.md",
+                "mode": "preview",
+                "source": false
               },
-              "icon": "lucide-file-text",
-              "title": "Windows Privilege Escalation - cheatsheet"
+              "icon": "lucide-file",
+              "title": "Attacking Common Services"
             }
           }
         ],
@@ -55,7 +57,7 @@
               "state": {
                 "sortOrder": "byCreatedTimeReverse",
                 "autoReveal": false,
-                "showSearch": true,
+                "showSearch": false,
                 "searchQuery": ""
               },
               "icon": "lucide-folder-closed",
@@ -204,15 +206,19 @@
   },
   "active": "fd7aa2dbade6b886",
   "lastOpenFiles": [
-    "24 - Windows Privilege Escalation/Windows Privilege Escalation.md",
-    "24 - Windows Privilege Escalation/Windows Privilege Escalation - cheatsheet.pdf",
-    "05 - File Transfers/File Transfers.md",
-    "06 - Shells & Payloads/Shells & Payloads.md",
-    "wxw.md",
+    "02 - Footprinting/Footprinting.md",
+    "25 - Documentation & Reporting/Documentation & Reporting.md",
+    "02 - Footprinting/Footprinting - cheatsheet.pdf",
     "imported-content/SUMMARY.md",
+    "25 - Documentation & Reporting",
+    "wxw.md",
+    "11 - Active Directory Enumeration & Attacks/Active Directory Enumeration & Attacks.md",
+    "24 - Windows Privilege Escalation/Windows Privilege Escalation.md",
+    "05 - File Transfers/File Transfers.md",
+    "24 - Windows Privilege Escalation/Windows Privilege Escalation - cheatsheet.pdf",
+    "06 - Shells & Payloads/Shells & Payloads.md",
     "24 - Windows Privilege Escalation",
     "08 - Password Attacks/Password Attacks.md",
-    "11 - Active Directory Enumeration & Attacks/Active Directory Enumeration & Attacks.md",
     "11 - Active Directory Enumeration & Attacks/Active Directory Enumeration & Attacks - cheatsheet.pdf",
     "23 - Linux Privilege Escalation/Linux Privilege Escalation.md",
     "22 - Attacking Common Applications/Attacking Common Applications.md",
@@ -233,8 +239,6 @@
     "10 - Pivoting, Tunneling, and Port Forwarding/Pivoting, Tunneling, and Port Forwarding.md",
     "04 - Vulnerability Assessment/Vulnerability Assessment.md",
     "03 - Information Gathering - Web Edition/Information Gathering - Web Edition.md",
-    "02 - Footprinting/Footprinting.md",
-    "01 - Network Enumeration with Nmap/Nmap.md",
     "01 - Network Enumeration with Nmap/Network Enumeration with Nmap - cheatsheet.pdf",
     "06 - Shells & Payloads/Shells & Payloads - cheatsheet.pdf",
     "Pasted image 20261023171821.png",
@@ -246,8 +250,6 @@
     "Pasted image 20261023170847.png",
     "Pasted image 20261023171232.png",
     "Pasted image 20261024184031.png",
-    "Pasted image 20261024184041.png",
-    "03 - Information Gathering - Web Edition/Information Gathering - Web Edition - cheatsheet.pdf",
-    "02 - Footprinting/Footprinting - cheatsheet.pdf"
+    "Pasted image 20261024184041.png"
   ]
 }
